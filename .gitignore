@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+obj/
+*.user
+*.suo
+*.pdb
+*.exe.config
+bin/Release/
+
+# Compiled output
+*.exe
+*.dll
+*.xml
+
+# NuGet packages
+packages/
+
+# Python
+__pycache__/
+*.pyc

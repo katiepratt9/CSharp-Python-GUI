@@ -1,0 +1,4 @@
+John Smith,pass1,student
+Dwayne Coby,pass2,student
+Sally Gunner,pass3,student
+Julian Bow,pass4,faculty
